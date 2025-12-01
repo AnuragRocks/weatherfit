@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="top-section">
+        <h1>Weather App</h1>
+        <h2>Check the weather anywhere</h2>
+    </div>
+
+    <div class="search-container">
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <ul id="list-suggestion"></ul>
+    </div>
+    <div id="loading-spinner" class="spinner" style="display: none;"></div>
+    <div id="weather-card" class="weather-card" style="display: none;">
+
+        <h2 id="city-name">--</h2>
+
+        <p id="date-time" style="font-size: 0.9rem; margin-top: -5px; margin-bottom: 20px;">--</p>
+
+        <div class="weather-main">
+            <img id="weather-icon" src="" alt="Weather Icon">
+            <h1 id="temperature">--°C</h1>
+        </div>
+
+        <p id="condition">--</p>
+
+        <div class="weather-details">
+            <div class="detail-item">
+                <span>Humidity</span>
+                <span id="humidity">--%</span>
+            </div>
+            <div class="detail-item">
+                <span>Wind Speed</span>
+                <span id="wind-speed">-- km/h</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
